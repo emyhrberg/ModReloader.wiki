@@ -28,7 +28,7 @@ This wiki aims to explain how to use the mod in the best way possible.
 
 - **Log Customization** for clearing, editing and adjusting log levels to suit debugging needs.
 
-- [**Mods List**]() to manage a list of all your mods and enable or disable any mod in-game effortlessly.
+- [**Mods List**](https://github.com/emyhrberg/ModHelper/wiki/Mods-List) to manage a list of all your mods and enable or disable any mod in-game effortlessly.
 
 
 
