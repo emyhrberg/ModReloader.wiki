@@ -24,4 +24,11 @@ To test changes in multiplayer, follow these steps:
 
 To quickly test compatibility with different setup of mods, you can open the mod menu and enable or disable any mod while in-game. To apply, press reload.
 
+To toggle the panel, click this button
+
+![image](https://github.com/user-attachments/assets/e3ac0b80-f465-4ba7-a354-665f1756e19f)
+
+Click enable or disable on the mods you wish to toggle from the "Manage Mods" menu. You can also change the view, filter by enabled/disabled mods, different client/server-sided mods, enable all, disable all and search for the desired mods to toggle. You can also open the config, view more info, visit the workshop, and delete a mod from this panel.
+
+![image](https://github.com/user-attachments/assets/b781fe65-53c6-492e-acd6-ebdc57250f67)
 
