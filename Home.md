@@ -22,13 +22,13 @@ To use as a standalone mod, it works by collapsing and expanding a hotbar in the
 
 Mod Helper offers a vast amount of features:
 
-🔹[Reload](#Reload) 
+🔹[Reload](https://github.com/emyhrberg/ModHelper/wiki/Reload) 
 
-🔹[Publicizer](#Publicizer)
+🔹[Publicizer](https://github.com/emyhrberg/ModHelper/wiki/Publicizer)
 
-🔹[Main Menu Improvements](#Main-Menu-Improvements)
+🔹[Main Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Main-Menu-Improvements)
 
-🔹[Exception Menu Improvements](#Exception-Menu-Improvements)
+🔹[Exception Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Reload/Exception-Menu-Improvements)
 
 
 
