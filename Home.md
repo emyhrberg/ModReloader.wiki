@@ -28,7 +28,7 @@ Mod Helper offers a vast amount of features:
 
 🔹[Main Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Main-Menu-Improvements)
 
-🔹[Exception Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Reload/Exception-Menu-Improvements)
+🔹[Exception Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Exception-Menu-Improvements)
 
 
 
