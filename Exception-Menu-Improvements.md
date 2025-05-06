@@ -1,5 +1,3 @@
-## Exception Menu 
-
 The exception menu sees some improvements:
 
 🔹A new "copy to clipboard" button
