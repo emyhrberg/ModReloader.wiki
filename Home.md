@@ -30,8 +30,6 @@ Mod Helper offers a vast amount of features:
 
 🔹[Exception Menu Improvements](#Exception-Menu-Improvements)
 
-🔹Debug Text
-
 
 
 
