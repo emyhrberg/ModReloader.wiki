@@ -18,6 +18,8 @@ For example, using Heros Mod with Mod Helper
 
 To use as a standalone mod, it works by collapsing and expanding a hotbar in the bottom of the screen and then use the features as you see fit.
 
+![image](https://github.com/user-attachments/assets/18d98e0e-be12-404e-9e14-b0e2ef200ee7)
+
 # Features
 
 Mod Helper offers a vast amount of features and improvements:
