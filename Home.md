@@ -20,15 +20,18 @@ To use as a standalone mod, it works by collapsing and expanding a hotbar in the
 
 # Features
 
-Mod Helper offers a vast amount of features:
+Mod Helper offers a vast amount of features and improvements:
 
 🔹[Reload](https://github.com/emyhrberg/ModHelper/wiki/Reload) 
 
 🔹[Publicizer](https://github.com/emyhrberg/ModHelper/wiki/Publicizer)
 
+🔹[UIElement Debugger](https://github.com/emyhrberg/ModHelper/wiki/UIElement-Debugger)
+
 🔹[Main Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Main-Menu-Improvements)
 
 🔹[Exception Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Exception-Menu-Improvements)
+
 
 
 
