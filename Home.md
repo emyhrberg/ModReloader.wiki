@@ -10,9 +10,9 @@ This wiki aims to explain how to get started with this mod and get you to your g
 
 Mod Helper integrates well with other mods. Simply open the hotbar in your choice of mod and the features Mod Helper offers will appear as clickable buttons.
 
-For example, using Heros Mod with Mod Helper
+For example in Heros Mod, new tools are added here:
 
-![image](https://github.com/user-attachments/assets/40729910-57eb-4b73-a4ae-94454af1e3f9)
+![OnPaste 20250512-042335](https://github.com/user-attachments/assets/c7c26915-2273-403c-b54d-018143594dfc)
 
 ### Regular use
 
