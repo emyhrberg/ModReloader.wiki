@@ -26,7 +26,7 @@ To quickly test compatibility with different setup of mods, you can open the mod
 
 To toggle the panel, click this button
 
-![image](https://github.com/user-attachments/assets/e3ac0b80-f465-4ba7-a354-665f1756e19f)
+![image](https://github.com/user-attachments/assets/2749cda0-92bf-4f6d-b49c-29ece0308a75)
 
 Click enable or disable on the mods you wish to toggle from the "Manage Mods" menu. You can also change the view, filter by enabled/disabled mods, different client/server-sided mods, enable all, disable all and search for the desired mods to toggle. You can also open the config, view more info, visit the workshop, and delete a mod from this panel.
 
