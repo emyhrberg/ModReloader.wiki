@@ -14,6 +14,10 @@ For example in Heros Mod, new tools are added here:
 
 ![OnPaste 20250512-042335](https://github.com/user-attachments/assets/c7c26915-2273-403c-b54d-018143594dfc)
 
+Similarly, in DragonLens you can add the tools:
+
+![image](https://github.com/user-attachments/assets/077930c2-7e8e-459a-b88a-8cc4050aeb08)
+
 ### Regular use
 
 To use as a standalone mod, it works by collapsing and expanding a hotbar in the bottom of the screen and then use the features as you see fit.
