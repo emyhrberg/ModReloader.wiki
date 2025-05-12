@@ -32,3 +32,17 @@ Click enable or disable on the mods you wish to toggle from the "Manage Mods" me
 
 ![image](https://github.com/user-attachments/assets/b781fe65-53c6-492e-acd6-ebdc57250f67)
 
+<details>
+
+<summary>Video demo</summary>
+
+### Mod List
+
+You can filter and search for mods to enable or disable:
+
+https://github.com/user-attachments/assets/f689c447-cd76-43c7-bd4e-a88d9586ede5
+
+</details>
+
+
+
