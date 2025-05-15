@@ -1,10 +1,12 @@
 # Configure reload settings
 
-Choose the mods you wish to reload in the Config, and modify settings to your liking:
+Choose the mods you wish to reload in the Config, and set the player and world you wish to reload with. 
+
+You can also configure some additional options to make reloading more efficient, such as automatically joining the world after the mods have been compiled, and saving the world before you reload in case you make changes to your world that you wish to keep after the reload is complete.
 
 ![image](https://github.com/user-attachments/assets/160b2a94-a275-40aa-a132-ade4062d1276)
 
-The reload tool will automatically update with the mods you have selected with the checkboxes.
+The reload tool will automatically update with the mods you have selected with the checkboxes. You can now reload your mod(s), either with [Singleplayer Reload](#singleplayer-reload) or [Multiplayer Reload](#multiplayer-reload)
 
 You can also reload directly from the config, open mod folders, projects, configs, and more using the icons next to the mods.
 
