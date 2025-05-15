@@ -2,8 +2,11 @@
 
 Choose the mods you wish to reload in the Config, and modify settings to your liking:
 
-![image](https://github.com/user-attachments/assets/9e481be3-6b42-4896-b4dc-1b494fd04087)
+![image](https://github.com/user-attachments/assets/160b2a94-a275-40aa-a132-ade4062d1276)
 
+The reload tool will automatically update with the mods you have selected with the checkboxes.
+
+You can also reload directly from the config, open mod folders, projects, configs, and more using the icons next to the mods.
 
 ## Singleplayer Reload
 Click the Reload (green) button to refresh the selected mods! 
@@ -26,11 +29,11 @@ To quickly test compatibility with different setup of mods, you can open the mod
 
 To toggle the panel, click this button
 
-![image](https://github.com/user-attachments/assets/2749cda0-92bf-4f6d-b49c-29ece0308a75)
+![image](https://github.com/user-attachments/assets/60c158b0-e577-449f-94dd-355fb280b294)
 
 Click enable or disable on the mods you wish to toggle from the "Manage Mods" menu. You can also change the view, filter by enabled/disabled mods, different client/server-sided mods, enable all, disable all and search for the desired mods to toggle. You can also open the config, view more info, visit the workshop, and delete a mod from this panel.
 
-![image](https://github.com/user-attachments/assets/b781fe65-53c6-492e-acd6-ebdc57250f67)
+![image](https://github.com/user-attachments/assets/5e5c8611-e85a-4cf9-a0cc-a66c84ca08bf)
 
 <details>
 
@@ -43,6 +46,12 @@ You can filter and search for mods to enable or disable:
 https://github.com/user-attachments/assets/f689c447-cd76-43c7-bd4e-a88d9586ede5
 
 </details>
+
+## Quick tip to open config faster
+
+If you have the DebugText showing in the bottom left corner, you can hover over it and right click to open and close the config.
+
+![OnPaste 20250516-013004](https://github.com/user-attachments/assets/8a0abb36-b691-4fe3-8e21-4121e21b9f49)
 
 
 
