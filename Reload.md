@@ -11,7 +11,9 @@ The reload tool will automatically update with the mods you have selected with t
 You can also reload directly from the config, open mod folders, projects, configs, and more using the icons next to the mods.
 
 ## Singleplayer Reload
-Click the Reload (green) button to refresh the selected mods! 
+Click the Reload (green) button to refresh the selected mods!
+
+![image](https://github.com/user-attachments/assets/4b5d7f98-80d6-444e-80b9-806988675db4) 
 
 ## Multiplayer Reload
 
