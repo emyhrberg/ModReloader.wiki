@@ -22,7 +22,7 @@ Similarly, in DragonLens you can add the tools:
 
 To use as a standalone mod, it works by collapsing and expanding a hotbar in the bottom of the screen and then use the features as you see fit.
 
-![image](https://github.com/user-attachments/assets/18d98e0e-be12-404e-9e14-b0e2ef200ee7)
+![image](https://github.com/user-attachments/assets/b73fe2c4-adbb-4766-92d4-16a132a538e9)
 
 # Features
 
