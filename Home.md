@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the Mod Helper wiki!
+Welcome to the Mod Reloader wiki!
 
 This wiki aims to explain how to get started with this mod and get you to your goal, making modding faster and more efficient.
 
@@ -8,7 +8,7 @@ This wiki aims to explain how to get started with this mod and get you to your g
 
 ### Use with CheatSheet, Heros Mod, DragonLens
 
-Mod Helper integrates well with other mods. Simply open the hotbar in your choice of mod and the features Mod Helper offers will appear as clickable buttons.
+Mod Reloader integrates well with other mods. Simply open the hotbar in your choice of mod and the features Mod Reloader offers will appear as clickable buttons.
 
 For example in Heros Mod, new tools are added here:
 
@@ -26,21 +26,14 @@ To use as a standalone mod, it works by collapsing and expanding a hotbar in the
 
 # Features
 
-Mod Helper offers a vast amount of features and improvements:
+Mod Reloader offers a vast amount of features and improvements:
 
-🔹[Reload](https://github.com/emyhrberg/ModHelper/wiki/Reload) 
+🔹[Reload](https://github.com/emyhrberg/ModReloader/wiki/Reload) 
 
-🔹[Publicizer](https://github.com/emyhrberg/ModHelper/wiki/Publicizer)
+🔹[Publicizer](https://github.com/emyhrberg/ModReloader/wiki/Publicizer)
 
-🔹[UIElement Debugger](https://github.com/emyhrberg/ModHelper/wiki/UIElement-Debugger)
+🔹[UIElement Debugger](https://github.com/emyhrberg/ModReloader/wiki/UIElement-Debugger)
 
-🔹[Main Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Main-Menu-Improvements)
+🔹[Main Menu Improvements](https://github.com/emyhrberg/ModReloader/wiki/Main-Menu-Improvements)
 
-🔹[Exception Menu Improvements](https://github.com/emyhrberg/ModHelper/wiki/Exception-Menu-Improvements)
-
-
-
-
-
-
-
+🔹[Exception Menu Improvements](https://github.com/emyhrberg/ModReloader/wiki/Exception-Menu-Improvements)
