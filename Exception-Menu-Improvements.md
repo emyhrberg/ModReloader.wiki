@@ -2,12 +2,10 @@ The exception menu sees some improvements:
 
 🔹A new "copy to clipboard" button
 
-WIP:
-
 🔹Navigate to file and line of error in Visual Studio
 
 🔹Prettier color formatting
 
-🔹Option to "retry" instead of only "continue"
+🔹Option to reload quickly and more tools
 
-![XeTf3KX](https://github.com/user-attachments/assets/e72b2334-882f-4285-b8b2-ab37e3fa629f)
+![image](https://github.com/user-attachments/assets/bb8a32b5-34d3-4adc-b649-3e9b33a9a153)
