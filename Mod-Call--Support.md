@@ -8,15 +8,17 @@ Mod Reloader provides support for `Mod.Call`, see the wiki for more info.
 
 ![image](https://github.com/user-attachments/assets/f0ef4cd9-04c9-4078-b135-f94feb6f97c3)
 
-# Steps
+# Usage
 
-1. Extract the .dll file from ModReloader. You can find instructions on the wiki on how to do this.
+## AddButton
+The following call will add a button with an action to Mod Reloader.
+```
+"AddButton", string buttonName, Action buttonClickedAction, Asset<Texture2D> buttonTexture, string tooltip
+```
 
-2. Place the .dll file in your lib folder in your mod. 
+# Example
 
-3. Add a reference to the dll in your `.csproj`
-
-4. See the following class for an example integration. Change with your own name and actions for the button as desired.
+See the following class for an example integration. Change with your own name and actions for the button as desired.
 
 ```
 using System;
@@ -30,10 +32,10 @@ public class ExampleModReloaderButtonIntegration : ModPlayer
         {
             MR.Call(
                 "AddButton",
-                "Example", // name
-                new Action(() => Main.NewText("Example")), // action
-                Ass.DragonLensToolIcon, // asset
-                "Example tooltip" // tooltip
+                "UIEditor", // your name
+                () => Main.NewText("UIEditor"), // your action
+                Assets.DragonLensToolIcon, // asset (the preview image has none provided)
+                "Edit UI layout" // your tooltip
             );
         }
     }
